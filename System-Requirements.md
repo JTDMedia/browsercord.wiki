@@ -20,4 +20,4 @@
 
 * **Why was it removed?** Maintaining support across various Linux distributions became too resource-intensive for our small team, leading to long compile times and oversized build files.
 * **Can I still use it?** Yes! Legacy support is available via our **1.x.x releases**, which include a `.deb` package.
-* **More Info**: [[Read the full explanation here →](https://www.google.com/search?q=%23link-to-your-page)](https://www.google.com/search?q=%23link-to-your-page)
+* **More Info**: [Read the full explanation here](https://github.com/JTDMedia/browsercord/wiki/Linux-Support-Update)
